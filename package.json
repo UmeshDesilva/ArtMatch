@@ -1,0 +1,16 @@
+{
+  "name": "artmatch",
+  "description": "A browser-based AI art generator using OpenAI's DALL·E",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "openai": "4.14.2"
+  },
+  "devDependencies": {
+        "vite": "latest"
+  }
+}
