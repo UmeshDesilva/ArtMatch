@@ -2,7 +2,7 @@ ArtMatch 👩‍🎨
 Browser app to generate AI art from painting descriptions using DALL·E.
 
 Quick Start
-Clone: git clone https://github.com/yourusername/artmatch.git && cd artmatch
+Clone: git clone https://github.com/UmeshDesilva/artmatch.git && cd artmatch
 Install: npm install
 Add API Key: Edit index.js – replace 'sk-your-key-here' with your OpenAI key (get at platform.openai.com).
 Run: npm run dev (opens at localhost:5173).
